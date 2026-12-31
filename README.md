@@ -1,30 +1,39 @@
 # Hi, I'm Habeeb 👋
 
-Computer & Communication Engineering student | Aspiring Backend & AI/ML Engineer
+**Computer & Communication Engineering Student | Aspiring Backend & AI/ML Engineer**
 
-## About Me
+I build Python-based applications that combine engineering, data analysis, and machine learning to solve real-world problems.
 
-- 🎓 Computer & Communication Engineering student
-- 🐍 Building projects with Python
-- 🤖 Exploring artificial intelligence and machine learning
-- ⚙️ Learning backend development and API integration
+## 🛠️ Technical Skills
 
-## Technical Skills
+**Languages:** Python
 
-Python · NumPy · Pandas · Scikit-learn · Matplotlib · Git · REST APIs · Streamlit
+**Backend Development:** REST APIs, API Integration
 
-## Featured Projects
+**Machine Learning:** Scikit-learn, Regression, Predictive Modelling
 
-- ⚽ Football Match Prediction System
-- 🏗️ Automated Blueprint Quantification
+**Data Analysis:** Pandas, NumPy, Matplotlib
 
-## Currently Learning
+**Development Tools:** Git, GitHub, Streamlit
+
+## 🚀 Featured Projects
+
+### Football Match Prediction System
+- Machine learning-based football match prediction.
+- Poisson and Logistic Regression models.
+- Interactive Streamlit application.
+
+## 📚 Currently Learning
 
 - Backend development
-- API integration
-- Machine learning
-- AI-powered applications
+- REST API integration
+- Advanced machine learning
+- AI application development
 
-## Career Objective
+## 🎯 Career Objective
 
-Seeking internship opportunities to apply my engineering, programming and machine learning skills to real-world problems.
+Seeking internship opportunities in backend development, artificial intelligence, and machine learning, where I can contribute to real-world engineering solutions and develop my technical expertise.
+
+## 📫 Connect With Me
+
+- GitHub: [Digital-Ghost95](https://github.com/Digital-Ghost95)
