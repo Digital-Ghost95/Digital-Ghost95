@@ -1,6 +1,13 @@
-# Hi, I'm Habeeb 👋
+<h1 align="center">Hi, I'm Habeeb 👋</h1>
+<h3 align="center">Computer & Communication Engineering Student | Aspiring Backend & AI/ML Engineer</h3>
 
-**Computer & Communication Engineering Student | Aspiring Backend & AI/ML Engineer**
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/REST%20APIs-2563EB?style=flat-square" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-F59E0B?style=flat-square" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+</p>
 
 I build Python-based applications that combine engineering, data analysis, and machine learning to solve real-world problems.
 
@@ -29,6 +36,10 @@ I build Python-based applications that combine engineering, data analysis, and m
 - REST API integration
 - Advanced machine learning
 - AI application development
+
+## 📊 GitHub Activity
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Digital-Ghost95&show_icons=true&hide_border=true)
 
 ## 🎯 Career Objective
 
