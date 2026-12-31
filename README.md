@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Habeeb 👋
 
-<!--
-**Digital-Ghost95/Digital-Ghost95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer & Communication Engineering student | Aspiring Backend & AI/ML Engineer
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Computer & Communication Engineering student
+- 🐍 Building projects with Python
+- 🤖 Exploring artificial intelligence and machine learning
+- ⚙️ Learning backend development and API integration
+
+## Technical Skills
+
+Python · NumPy · Pandas · Scikit-learn · Matplotlib · Git · REST APIs · Streamlit
+
+## Featured Projects
+
+- ⚽ Football Match Prediction System
+- 🏗️ Automated Blueprint Quantification
+
+## Currently Learning
+
+- Backend development
+- API integration
+- Machine learning
+- AI-powered applications
+
+## Career Objective
+
+Seeking internship opportunities to apply my engineering, programming and machine learning skills to real-world problems.
